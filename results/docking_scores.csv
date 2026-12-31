@@ -1,0 +1,7 @@
+rank,name,best_score_kcal_mol,mean_top3_kcal_mol,n_poses,heavy_atoms,ligand_efficiency,poses_file
+1,Lapatinib,-8.97,-8.72,9,40,0.224,Lapatinib_poses.pdbqt
+2,Gefitinib,-8.18,-7.96,9,31,0.264,Gefitinib_poses.pdbqt
+3,Erlotinib,-6.9,-6.79,9,29,0.238,Erlotinib_poses.pdbqt
+4,Ibuprofen,-6.56,-6.38,9,15,0.437,Ibuprofen_poses.pdbqt
+5,Caffeine,-5.77,-5.69,9,14,0.412,Caffeine_poses.pdbqt
+6,Aspirin,-5.76,-5.74,9,13,0.443,Aspirin_poses.pdbqt

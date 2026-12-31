@@ -1,0 +1,8 @@
+
+__pycache__/
+*.pyc
+.venv/
+data/*.pdb
+results/receptor*
+results/ligands/
+results/docking/*.pdbqt

@@ -1,0 +1,11 @@
+# Install RDKit/Vina via conda (see README); the rest via pip
+biopython>=1.81
+rdkit>=2023.9
+meeko>=0.6
+gemmi>=0.6
+pdb2pqr>=3.6
+vina>=1.2.5
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+tabulate>=0.9

@@ -1,0 +1,2 @@
+chain,n_residues,first_residue,last_residue,hydrophobic_%,charged_%,mean_CA_bfactor
+A,312,672,995,41.7,29.5,60.6
